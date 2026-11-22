@@ -1,0 +1,28 @@
+/* Reading text uses a conventional font; display typography stays pixel-based. */
+:root{--reading-font:Arial,'Segoe UI',sans-serif}
+html body :is(
+  .planet-guide p,
+  .beacon-preview,
+  .preview-content>p,
+  .preview-features li,
+  .preview-tags span,
+  .preview-meta .preview-note,
+  .preview-flight-hint,
+  .project-lead,
+  .project-story p,
+  .project-story li,
+  .section-head>p,
+  .directions-intro>p,
+  .direction-body p,
+  .direction-body li,
+  .contact-section p,
+  .form-intro,
+  .group-subtitle,
+  .estimate-option strong,
+  .estimate-option small,
+  .estimate-result>p,
+  .result-hint,
+  .method p,
+  .gp-instructions .gp-steps li,
+  .gp-sphere-caption
+){font-family:var(--reading-font)}

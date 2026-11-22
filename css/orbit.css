@@ -53,6 +53,8 @@
 .project-count{display:inline;border:0;padding:6px 0;background:transparent;font:inherit;color:inherit;text-decoration:underline;text-decoration-color:#9aaba855;text-underline-offset:4px;cursor:pointer}
 .project-count:hover,.project-count:focus-visible{color:var(--accent);text-decoration-color:currentColor}
 .orbit-home .controls button{position:relative}
+.cybersecurity-column{display:flex;flex-direction:column;align-items:flex-start;gap:20px;min-width:0}
+.cybersecurity-column>p{margin:0}
 .beacon-description{white-space:normal;width:230px;max-width:55vw}
 @media(max-width:750px){.beacon-description{width:auto;max-width:100%}}
 
