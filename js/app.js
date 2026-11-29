@@ -197,7 +197,7 @@
       if(id!==transitionId)return;
       curtain.classList.add('is-giovanna-flight');
       $('#status').textContent='Возвращаемся к Giovanna · входим в облака';curtain.classList.add('is-active');
-      flight=curtain.animate([{opacity:0,transform:'scale(1.7)',backgroundColor:'transparent'},{opacity:.35,offset:.35},{opacity:1,transform:'scale(1)',backgroundColor:'#d6e3cd',offset:.9},{opacity:1,transform:'scale(1)',backgroundColor:'#d6e3cd'}],{duration:850,easing:'ease-in',fill:'forwards'});
+      flight=curtain.animate([{opacity:0,transform:'scale(1.7)',backgroundColor:'transparent'},{opacity:.35,offset:.35},{opacity:1,transform:'scale(1)',backgroundColor:'#d6e3cd'}],{duration:850,easing:'ease-in',fill:'forwards'});
     }});
     if(id!==transitionId||phase!=='solar')return;
     $('#skip-journey').hidden=true;try{sessionStorage.setItem('esscale-arrival','yes');}catch{}location.assign(projects[selected].page);
@@ -209,7 +209,7 @@
     canvas.style.transformOrigin=origin;
     zoom=canvas.animate([{transform:'scale(1)'},{transform:'scale(4.8)'}],{duration:900,easing:'cubic-bezier(.5,0,.7,.4)',fill:'forwards'});
     curtain.classList.add('is-active');
-    flight=curtain.animate([{opacity:0,transform:'scale(1.7)',backgroundColor:'transparent'},{opacity:.3,offset:.3},{opacity:1,transform:'scale(1)',backgroundColor:'#d6e3cd',offset:.78},{opacity:1,transform:'scale(1)',backgroundColor:'#d6e3cd'}],{duration:900,easing:'ease-in',fill:'forwards'});
+    flight=curtain.animate([{opacity:0,transform:'scale(1.7)',backgroundColor:'transparent'},{opacity:.3,offset:.3},{opacity:1,transform:'scale(1)',backgroundColor:'#d6e3cd'}],{duration:900,easing:'ease-in',fill:'forwards'});
     try{await flight.finished;}catch{return;}
     if(id!==transitionId)return;
     try{sessionStorage.setItem('esscale-arrival','yes');}catch{}
@@ -229,7 +229,7 @@
     const point=project(projects[index]);canvas.style.transformOrigin=`${Math.round(point.x*P)}px ${Math.round(point.y*P)}px`;
     curtain.classList.add('is-active');
     zoom=canvas.animate([{transform:'scale(4.8)'},{transform:'scale(1)'}],{duration:1100,easing:'cubic-bezier(.15,.55,.25,1)',fill:'both'});
-    flight=curtain.animate([{opacity:1,transform:'scale(1)',backgroundColor:'#d6e3cd'},{opacity:1,offset:.15,backgroundColor:'#d6e3cd'},{opacity:.6,transform:'scale(1.3)',backgroundColor:'transparent',offset:.45},{opacity:0,transform:'scale(1.7)',offset:.85},{opacity:0,transform:'scale(1.7)'}],{duration:1100,easing:'ease-out',fill:'both'});
+    flight=curtain.animate([{opacity:1,transform:'scale(1)',backgroundColor:'#d6e3cd'},{opacity:.6,transform:'scale(1.3)',backgroundColor:'transparent',offset:.45},{opacity:0,transform:'scale(1.7)'}],{duration:1100,easing:'ease-out',fill:'both'});
     draw(0);
     try{await flight.finished;}catch{return;}
     if(id!==transitionId)return;cancel();remember();
