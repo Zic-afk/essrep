@@ -24,3 +24,10 @@ body.scandere-page{margin:0;background-color:#060c12;background-image:radial-gra
 @media(min-width:761px){.scandere-page #scandere-spatial-graph-v2 .scg-space{height:700px;min-height:700px}.scandere-page #scandere-spatial-graph-v2 .scg-detail{margin-top:155px;max-height:440px;min-height:0;overflow:auto;scrollbar-width:thin;scrollbar-color:#55746e #0b151e}}
 
 .scandere-page #scandere-spatial-graph-v2 .scg-event>button{padding-top:11px;padding-bottom:17px}
+@media(max-width:760px){
+ .scandere-page #scandere-spatial-graph-v2 .scg-caption{left:20px;right:20px;bottom:104px;max-width:none;text-align:left;font-size:11px;line-height:1.5}
+ .scandere-page #scandere-spatial-graph-v2 .scg-space-label{left:20px;bottom:78px}
+ .scandere-page #scandere-spatial-graph-v2 .scg-view{left:20px;right:20px;gap:5px}
+ .scandere-page #scandere-spatial-graph-v2 .scg-view button{min-width:0;flex:1;padding-inline:4px}
+ .scandere-page #scandere-spatial-graph-v2 .scg-view button:last-child{flex:2;white-space:nowrap}
+}
